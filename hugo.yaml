@@ -1,0 +1,23 @@
+baseURL: "https://askjeffp.com/"
+title: Jeff Picazio
+enableRobotsTXT: true
+defaultContentLanguage: en
+disableKinds:
+  - taxonomy
+  - term
+  - rss
+  - section
+
+languages:
+  en:
+    locale: en-US
+    title: Jeff Picazio
+
+caches:
+  images:
+    dir: :cacheDir/images
+
+params:
+  description: "Jeff Picazio is a Citrix Virtualization Architect with 15+ years of enterprise migration experience. Based in Rhode Island."
+  images:
+    - /og-image.png

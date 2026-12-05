@@ -1,0 +1,14 @@
+{{ $p := hugo.Data.profile }}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ "/" | relURL }}">
+      <span class="brand-mark" aria-hidden="true">{{ $p.monogram }}</span>
+      <span class="brand-name">{{ $p.name }}</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      {{ range $p.nav }}
+      <a href="{{ .href }}">{{ .label }}</a>
+      {{ end }}
+    </nav>
+  </div>
+</header>

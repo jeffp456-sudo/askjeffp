@@ -1,0 +1,89 @@
+# Site content — edit this file to update the page.
+# Templates read from site.Data.profile.
+
+name: Jeff Picazio
+monogram: JP
+tagline: "Citrix Virtualization Architect | 15+ Years Enterprise Migrations"
+intro: >-
+  I design, migrate, and support enterprise Citrix and VDI environments,
+  helping organizations move through complex desktop and application
+  transformations with a steady, practical hand.
+meta_title: "Jeff Picazio — Citrix Virtualization Architect"
+meta_description: >-
+  Jeff Picazio is a Citrix Virtualization Architect with 15+ years of
+  enterprise migration experience. Based in Rhode Island.
+canonical_url: "https://askjeffp.com/"
+og_image: /og-image.png
+og_image_alt: "Jeff Picazio, Citrix Virtualization Architect"
+
+about:
+  heading: About
+  body: >-
+    I'm a Senior Systems Engineer and Citrix Virtualization Architect/Consultant
+    with 15+ years of experience, based in Rhode Island. I work with CVAD, PVS,
+    MCS, NetScaler, VMware, Azure/hybrid, Active Directory, and PowerShell
+    automation.
+
+services:
+  heading: Services
+  items:
+    - title: Citrix/VDI architecture and migrations
+      summary: Architecture, upgrades, and enterprise Citrix Virtual Desktop Infrastructure migrations.
+    - title: Linux VDA deployments
+      summary: Planning and delivery of Linux Virtual Delivery Agent deployments.
+    - title: Hybrid cloud
+      summary: Hybrid and Azure-connected virtual desktop and infrastructure work.
+    - title: AD/identity
+      summary: Active Directory and identity support for VDI and enterprise environments.
+    - title: PowerShell automation
+      summary: Automation for repeatable Citrix, Windows, and infrastructure operations.
+    - title: Infrastructure troubleshooting
+      summary: Practical diagnosis and resolution of complex infrastructure issues.
+
+certifications:
+  heading: Certifications
+  items:
+    - name: Microsoft MCSE
+      detail: ""
+    - name: Citrix
+      detail: "XenApp/XenDesktop VAD 7.15–2320 LTSR SME, PVS, XenMobile, NetScaler"
+    - name: VMware VCP 7.x
+      detail: ""
+    - name: AD/LDAP
+      detail: ""
+
+experience:
+  heading: Selected experience
+  items:
+    - organization: TekSystems
+      detail: Lifespan PACS/Epic migrations
+    - organization: Ally Bank
+      detail: "CVAD 7.15 LTSR migration, PVS for 5k+ desktops"
+    - organization: Citizens Bank
+      detail: VDI rollouts
+    - organization: TCS at Staples
+      detail: ""
+    - organization: IBM Systems
+      detail: ""
+    - organization: Citrix Systems
+      detail: "SDET, 2000–2013"
+
+contact:
+  heading: Contact
+  email: jpicazio@gmail.com
+  phone_display: "(561) 523-3008"
+  phone_tel: "+15615233008"
+  linkedin_url: "https://www.linkedin.com/in/jeffrey-picazio-a8b38918b"
+  linkedin_label: "linkedin.com/in/jeffrey-picazio-a8b38918b"
+
+nav:
+  - label: About
+    href: "#about"
+  - label: Services
+    href: "#services"
+  - label: Certifications
+    href: "#certifications"
+  - label: Experience
+    href: "#experience"
+  - label: Contact
+    href: "#contact"

@@ -1,0 +1,112 @@
+{{ define "main" }}
+{{ $p := hugo.Data.profile }}
+
+<section class="hero" aria-labelledby="hero-name">
+  <div class="wrap hero-inner">
+    <p class="eyebrow">Based in Rhode Island</p>
+    <h1 id="hero-name">{{ $p.name }}</h1>
+    <p class="tagline">{{ $p.tagline }}</p>
+    <p class="intro">{{ $p.intro }}</p>
+    <p class="hero-actions">
+      <a class="button" href="#contact">Get in touch</a>
+      <a class="text-link" href="#experience">Selected experience</a>
+    </p>
+  </div>
+</section>
+
+<section id="about" class="section" aria-labelledby="about-heading">
+  <div class="wrap section-grid">
+    <div class="section-label">
+      <p class="kicker">01</p>
+      <h2 id="about-heading">{{ $p.about.heading }}</h2>
+    </div>
+    <div class="section-body">
+      <p class="lede">{{ $p.about.body }}</p>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section" aria-labelledby="services-heading">
+  <div class="wrap">
+    <div class="section-grid">
+      <div class="section-label">
+        <p class="kicker">02</p>
+        <h2 id="services-heading">{{ $p.services.heading }}</h2>
+      </div>
+      <div class="section-body">
+        <ul class="card-grid">
+          {{ range $p.services.items }}
+          <li class="card">
+            <h3>{{ .title }}</h3>
+            {{ with .summary }}<p>{{ . }}</p>{{ end }}
+          </li>
+          {{ end }}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications" class="section" aria-labelledby="certs-heading">
+  <div class="wrap section-grid">
+    <div class="section-label">
+      <p class="kicker">03</p>
+      <h2 id="certs-heading">{{ $p.certifications.heading }}</h2>
+    </div>
+    <div class="section-body">
+      <ul class="cert-list">
+        {{ range $p.certifications.items }}
+        <li>
+          <strong>{{ .name }}</strong>
+          {{ with .detail }}<span>{{ . }}</span>{{ end }}
+        </li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section" aria-labelledby="experience-heading">
+  <div class="wrap section-grid">
+    <div class="section-label">
+      <p class="kicker">04</p>
+      <h2 id="experience-heading">{{ $p.experience.heading }}</h2>
+    </div>
+    <div class="section-body">
+      <ul class="experience-list">
+        {{ range $p.experience.items }}
+        <li>
+          <h3>{{ .organization }}</h3>
+          {{ with .detail }}<p>{{ . }}</p>{{ end }}
+        </li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section section-contact" aria-labelledby="contact-heading">
+  <div class="wrap section-grid">
+    <div class="section-label">
+      <p class="kicker">05</p>
+      <h2 id="contact-heading">{{ $p.contact.heading }}</h2>
+    </div>
+    <div class="section-body">
+      <ul class="contact-list">
+        <li>
+          <span class="contact-label">Email</span>
+          <a href="mailto:{{ $p.contact.email }}">{{ $p.contact.email }}</a>
+        </li>
+        <li>
+          <span class="contact-label">Phone</span>
+          <a href="tel:{{ $p.contact.phone_tel }}">{{ $p.contact.phone_display }}</a>
+        </li>
+        <li>
+          <span class="contact-label">LinkedIn</span>
+          <a href="{{ $p.contact.linkedin_url }}" rel="noopener noreferrer">{{ $p.contact.linkedin_label }}</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{ end }}
