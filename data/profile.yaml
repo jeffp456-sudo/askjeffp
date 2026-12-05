@@ -3,15 +3,15 @@
 
 name: Jeff Picazio
 monogram: JP
-tagline: "Citrix Virtualization Architect | 15+ Years Enterprise Migrations"
+tagline: "Citrix Virtualization Architect | 20+ Years of Citrix Experience"
 intro: >-
   I design, migrate, and support enterprise Citrix and VDI environments,
   helping organizations move through complex desktop and application
   transformations with a steady, practical hand.
 meta_title: "Jeff Picazio — Citrix Virtualization Architect"
 meta_description: >-
-  Jeff Picazio is a Citrix Virtualization Architect with 15+ years of
-  enterprise migration experience. Based in Rhode Island.
+  Jeff Picazio is a Citrix Virtualization Architect with 20+ years of
+  Citrix experience, currently Citrix Architect at Clemson University. Based in Rhode Island.
 canonical_url: "https://askjeffp.com/"
 og_image: /og-image.png
 og_image_alt: "Jeff Picazio, Citrix Virtualization Architect"
@@ -20,7 +20,8 @@ about:
   heading: About
   body: >-
     I'm a Senior Systems Engineer and Citrix Virtualization Architect/Consultant
-    with 15+ years of experience, based in Rhode Island. I work with CVAD, PVS,
+    with 20+ years of Citrix experience, based in Rhode Island. Since April 2026
+    I've been the remote Citrix Architect for Clemson University's CUI VDI environment. I work with CVAD, PVS,
     MCS, NetScaler, VMware, Azure/hybrid, Active Directory, and PowerShell
     automation.
 
@@ -55,6 +56,8 @@ certifications:
 experience:
   heading: Selected experience
   items:
+    - organization: Clemson University
+      detail: "Citrix Architect (remote), April 2026 – present: CUI VDI architecture, Windows images, L2/L3 Citrix support"
     - organization: TekSystems
       detail: Lifespan PACS/Epic migrations
     - organization: Ally Bank
@@ -70,6 +73,8 @@ experience:
 
 contact:
   heading: Contact
+  resume_url: Jeff-Picazio-Resume.pdf
+  resume_label: Download resume (PDF)
   email: jpicazio@gmail.com
   phone_display: "(561) 523-3008"
   phone_tel: "+15615233008"
