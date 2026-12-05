@@ -3,7 +3,7 @@ name: Build and deploy
 # Official Hugo-on-GitHub-Pages flow, adapted for this site:
 # installs Hugo extended (not the standard binary) and uses America/New_York.
 # This file is local only until you push the repo. Do not add a remote from
-# this workspace unless you intend to publish.
+# baseURL comes from GitHub Pages, so it switches to askjeffp.com once the custom domain is set.
 
 env:
   HUGO_VERSION: 0.171.0
@@ -57,7 +57,7 @@ jobs:
 
       - name: Build
         run: |
-          hugo --gc --minify --baseURL "https://askjeffp.com/"
+          hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
