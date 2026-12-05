@@ -1,0 +1,29 @@
+{{- /* Inline SVG icons. Pass an icon name: architecture, linux, cloud, identity, automation, troubleshooting, badge. */ -}}
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+{{- if eq . "architecture" -}}
+  <rect x="3" y="3" width="7" height="7" rx="1.2"/>
+  <rect x="14" y="3" width="7" height="7" rx="1.2"/>
+  <rect x="3" y="14" width="7" height="7" rx="1.2"/>
+  <rect x="14" y="14" width="7" height="7" rx="1.2"/>
+{{- else if eq . "linux" -}}
+  <rect x="3.5" y="4.5" width="17" height="15" rx="2"/>
+  <polyline points="7.5 10 9.5 12 7.5 14"/>
+  <line x1="11.5" y1="14" x2="16" y2="14"/>
+{{- else if eq . "cloud" -}}
+  <path d="M7.5 18h9.2A4.3 4.3 0 0 0 19 10.2 6 6 0 0 0 7.15 9.1 4.2 4.2 0 0 0 7.5 18z"/>
+{{- else if eq . "identity" -}}
+  <path d="M12 22s8-4 8-10V6l-8-3-8 3v6c0 6 8 10 8 10z"/>
+  <path d="M9.5 12.2l1.7 1.7 3.5-3.6"/>
+{{- else if eq . "automation" -}}
+  <polyline points="8 16 4 12 8 8"/>
+  <polyline points="16 8 20 12 16 16"/>
+  <line x1="13" y1="6" x2="11" y2="18"/>
+{{- else if eq . "troubleshooting" -}}
+  <path d="M14.7 6.3a4.1 4.1 0 0 0-5.8 5.8L3 18l3 3 5.9-5.9a4.1 4.1 0 0 0 5.8-5.8l-2.6 2.6-2.1-.1-.1-2.1 2.6-2.6z"/>
+{{- else if eq . "badge" -}}
+  <circle cx="12" cy="12" r="8"/>
+  <path d="M8.4 12.3l2.4 2.4 4.8-5.2"/>
+{{- else -}}
+  <circle cx="12" cy="12" r="7"/>
+{{- end -}}
+</svg>

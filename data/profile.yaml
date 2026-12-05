@@ -4,6 +4,7 @@
 name: Jeff Picazio
 monogram: JP
 tagline: "Citrix Virtualization Architect | 20+ Years of Citrix Experience"
+location_label: Based in Rhode Island
 intro: >-
   I design, migrate, and support enterprise Citrix and VDI environments,
   helping organizations move through complex desktop and application
@@ -15,6 +16,7 @@ meta_description: >-
 canonical_url: "https://askjeffp.com/"
 og_image: /og-image.png
 og_image_alt: "Jeff Picazio, Citrix Virtualization Architect"
+photo_alt: "Portrait of Jeff Picazio in a navy suit"
 
 about:
   heading: About
@@ -25,20 +27,55 @@ about:
     MCS, NetScaler, VMware, Azure/hybrid, Active Directory, and PowerShell
     automation.
 
+stats:
+  heading: Highlights
+  items:
+    - value: "20+"
+      label: Years of Citrix experience
+    - value: "5,000+"
+      label: Desktops at Ally Bank (PVS)
+    - value: "2000–2013"
+      label: Engineer at Citrix Systems
+
+technologies:
+  heading: Technologies
+  items:
+    - Citrix CVAD
+    - Citrix PVS
+    - MCS
+    - NetScaler
+    - Citrix Cloud / DaaS
+    - Citrix App Layering
+    - Citrix WEM
+    - VMware vSphere
+    - Azure / AVD
+    - Hyper-V
+    - Active Directory
+    - PowerShell
+    - Windows Server
+    - Intune
+    - ControlUp
+
 services:
   heading: Services
   items:
     - title: Citrix/VDI architecture and migrations
+      icon: architecture
       summary: Architecture, upgrades, and enterprise Citrix Virtual Desktop Infrastructure migrations.
     - title: Linux VDA deployments
+      icon: linux
       summary: Planning and delivery of Linux Virtual Delivery Agent deployments.
     - title: Hybrid cloud
+      icon: cloud
       summary: Hybrid and Azure-connected virtual desktop and infrastructure work.
     - title: AD/identity
+      icon: identity
       summary: Active Directory and identity support for VDI and enterprise environments.
     - title: PowerShell automation
+      icon: automation
       summary: Automation for repeatable Citrix, Windows, and infrastructure operations.
     - title: Infrastructure troubleshooting
+      icon: troubleshooting
       summary: Practical diagnosis and resolution of complex infrastructure issues.
 
 certifications:
@@ -57,22 +94,53 @@ experience:
   heading: Selected experience
   items:
     - organization: Clemson University
-      detail: "Citrix Architect (remote), April 2026 – present: CUI VDI architecture, Windows images, L2/L3 Citrix support"
+      title: Citrix Architect
+      dates: April 2026 – present
+      location: Remote
+      detail: "CUI VDI architecture, Windows images, L2/L3 Citrix support"
     - organization: TekSystems
+      title: ""
+      dates: ""
+      location: ""
       detail: Lifespan PACS/Epic migrations
     - organization: Ally Bank
+      title: Senior Citrix Engineer / Virtualization Consultant
+      dates: June 2022 – July 2025
+      location: Remote
       detail: "CVAD 7.15 LTSR migration, PVS for 5k+ desktops"
     - organization: Citizens Bank
+      title: Lead Virtualization Engineer
+      dates: December 2019 – June 2022
+      location: Remote / East Coast HQ
       detail: VDI rollouts
     - organization: TCS at Staples
-      detail: ""
-    - organization: IBM Systems
+      title: Citrix Architect
+      dates: September 2018 – August 2019
+      location: Framingham, MA
       detail: ""
     - organization: Citrix Systems
-      detail: "SDET, 2000–2013"
+      title: Senior Software Systems Engineer (SDET)
+      dates: August 2010 – September 2013
+      location: Fort Lauderdale, FL
+      detail: ""
+    - organization: IBM Systems
+      title: Citrix Architect (Consultant)
+      dates: May 2009 – August 2010
+      location: Remote
+      detail: ""
+    - organization: Citrix Systems
+      title: Lead Software Test Engineer
+      dates: March 2000 – February 2009
+      location: Fort Lauderdale, FL
+      detail: ""
 
 contact:
   heading: Contact
+  lead: >-
+    Have a Citrix, VDI, or virtualization project in mind? I would be glad
+    to talk it through.
+  email_cta: Email Jeff
+  phone_cta: Call
   resume_url: Jeff-Picazio-Resume.pdf
   resume_label: Download resume (PDF)
   email: jpicazio@gmail.com

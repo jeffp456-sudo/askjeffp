@@ -18,6 +18,6 @@ caches:
     dir: :cacheDir/images
 
 params:
-  description: "Jeff Picazio is a Citrix Virtualization Architect with 15+ years of enterprise migration experience. Based in Rhode Island."
+  description: "Jeff Picazio is a Citrix Virtualization Architect with 20+ years of Citrix experience, currently Citrix Architect at Clemson University. Based in Rhode Island."
   images:
     - /og-image.png
